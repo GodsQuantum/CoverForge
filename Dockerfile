@@ -1,4 +1,4 @@
-FROM node:24-bookworm-slim AS web
+FROM node:25-bookworm-slim AS web
 WORKDIR /src/web
 COPY web/package*.json ./
 RUN npm ci
